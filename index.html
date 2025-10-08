@@ -1,0 +1,383 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhammad Umair Khan — Full Stack & DevOps Engineer</title>
+  <meta name="description" content="Muhammad Umair Khan — Full Stack & DevOps Engineer. Portfolio showcasing cloud-native architecture, CI/CD, IaC and automation.">
+
+  <!-- Fonts -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+
+
+<!-- Floating Background Elements -->
+<div class="floating-bg" aria-hidden="true">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="blob b4"></div>
+</div>
+
+<!-- NAV -->
+<header class="nav" role="banner">
+  <div class="container nav-inner">
+    <div class="brand">
+      <svg class="icon terminal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h6M4 18h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-text">Muhammad Umair Khan</span>
+    </div>
+
+    <nav class="nav-links" id="navLinks" role="navigation" aria-label="Primary">
+      <button class="nav-btn" data-target="home">Home</button>
+      <button class="nav-btn" data-target="about">About</button>
+      <button class="nav-btn" data-target="skills">Skills</button>
+      <button class="nav-btn" data-target="projects">Projects</button>
+      <button class="nav-btn" data-target="certifications">Certifications</button>
+      <button class="nav-btn" data-target="contact">Contact</button>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="themeToggle" class="btn icon-btn" aria-label="Toggle theme">🌙</button>
+      <button id="mobileToggle" class="mobile-toggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <button class="mobile-item" data-target="home">Home</button>
+      <button class="mobile-item" data-target="about">About</button>
+      <button class="mobile-item" data-target="skills">Skills</button>
+      <button class="mobile-item" data-target="projects">Projects</button>
+      <button class="mobile-item" data-target="certifications">Certifications</button>
+      <button class="mobile-item" data-target="contact">Contact</button>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main role="main">
+
+  <!-- HERO -->
+  <section id="home" class="hero" tabindex="-1" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="badge" aria-hidden="true">
+        <svg class="icon badge-icon" viewBox="0 0 24 24" fill="none"><path d="M3 12h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        Available for opportunities
+      </div>
+
+      <h1 id="hero-title" class="hero-title">
+        <span class="gradient-text">Muhammad Umair Khan</span>
+      </h1>
+
+      <h2 class="hero-sub">Full Stack &amp; DevOps Engineer</h2>
+
+      <p class="hero-desc">
+        I build scalable, secure, and automated cloud-native applications. Expertise in Python, Django, React, Node.js, Kubernetes, Docker, AWS & Azure, CI/CD and Infrastructure as Code.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn primary" data-target="projects">View Projects</button>
+        <button class="btn outline" data-target="contact">Get In Touch</button>
+      </div>
+
+      <div class="socials" aria-label="Social links">
+        <a href="https://github.com/Umairkhan603" target="_blank" aria-label="GitHub" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.6-4-1.6-.6-1.6-1.4-2-1.4-2-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 .1 1.6.7 2 .9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.9 0-1.3.4-2.3 1-3.2-.1-.3-.4-1.6.1-3.3 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.7.2 3 .1 3.3.6.8 1 1.9 1 3.2 0 4.6-2.7 5.6-5.3 5.9.4.4.8 1 .8 2v3c0 .3.2.6.8.5A12 12 0 0 0 12 .5z" fill="currentColor"/></svg>
+        </a>
+        <a href="www.linkedin.com/in/muhammad-umair-khan-3b79b7280" target="_blank" aria-label="LinkedIn" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.6v1.7h.05c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5V21H17v-5.3c0-1.3 0-3-1.8-3s-2 1.3-2 2.9V21H10z" fill="currentColor"/></svg>
+        </a>
+        <a href="mailto:umair@example.com" aria-label="Email">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v12h18V6l-9 6L3 6z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section" aria-labelledby="about-title">
+    <div class="container">
+      <h2 id="about-title" class="section-title">About <span class="accent">Me</span></h2>
+
+      <div class="grid two-col">
+        <div class="about-left">
+          <p>I'm a Full Stack & DevOps Engineer with 4+ years of experience delivering scalable applications and automated infrastructure. I focus on automation, reliability, and security across the development lifecycle.</p>
+          <p>My approach combines strong software engineering practices with infrastructure automation to enable fast, safe delivery of features and reliable systems in production.</p>
+
+          <div class="badges" aria-hidden="true">
+            <span class="pill">4+ Years Experience</span>
+            <span class="pill">Cloud & DevOps</span>
+            <span class="pill">Full Stack</span>
+          </div>
+        </div>
+
+        <div class="about-right card" aria-hidden="false">
+          <div class="feature">
+            <div class="icon-wrap" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M3 3h18v6H3zM3 11h18v10H3z" fill="currentColor"/></svg></div>
+            <div>
+              <h3>Cloud Architecture</h3>
+              <p>Designing resilient, scalable cloud solutions across AWS and Azure.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="icon-wrap" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M3 12h18M6 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+            <div>
+              <h3>CI/CD & Automation</h3>
+              <p>CI/CD pipelines, GitOps, and infrastructure as code for rapid and reliable delivery.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <div class="icon-wrap" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+            <div>
+              <h3>Security & Best Practices</h3>
+              <p>Integrating DevSecOps and observability to keep systems secure and observable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt" aria-labelledby="skills-title">
+    <div class="container">
+      <h2 id="skills-title" class="section-title">Technical <span class="accent">Skills</span></h2>
+      <p class="lead">Python, Django, React, Node.js, TypeScript, Docker, Kubernetes, AWS, Azure, CI/CD, Terraform, GitHub Actions</p>
+
+      <div class="grid skills-grid" role="list" aria-label="Skills list">
+        <div class="skill card" role="listitem"><div class="skill-icon">🐍</div><div class="skill-name">Python</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">⚛️</div><div class="skill-name">React</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">🟦</div><div class="skill-name">Django</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">🟢</div><div class="skill-name">Node.js</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">🐳</div><div class="skill-name">Docker</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">☸️</div><div class="skill-name">Kubernetes</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">☁️</div><div class="skill-name">AWS</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">🔷</div><div class="skill-name">Azure</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">⚙️</div><div class="skill-name">Terraform</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">🔀</div><div class="skill-name">GitHub Actions</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">📊</div><div class="skill-name">Prometheus</div></div>
+        <div class="skill card" role="listitem"><div class="skill-icon">📈</div><div class="skill-name">Grafana</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section" aria-labelledby="projects-title">
+    <div class="container">
+      <h2 id="projects-title" class="section-title">Featured <span class="accent">Projects</span></h2>
+      <p class="lead">Selected projects demonstrating web development, cloud architecture and DevOps automation</p>
+
+      <div class="grid projects-grid" role="list">
+        <article class="project card" role="listitem">
+          <h3>Convertify</h3>
+          <p>Modern e-commerce platform with React frontend and Django backend. Includes payment integration and admin dashboards.</p>
+          <div class="tech">
+            <span class="pill small">React</span>
+            <span class="pill small">Django</span>
+            <span class="pill small">Docker</span>
+          </div>
+          <a href="https://github.com/Umairkhan603/Convertify" class="link" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+        <article class="project card" role="listitem">
+          <h3>Maintenance Company Website</h3>
+          <p>Corporate website with CMS integration, optimized for performance and SEO.</p>
+          <div class="tech">
+            <span class="pill small">HTML</span>
+            <span class="pill small">CSS</span>
+            <span class="pill small">JS</span>
+          </div>
+          <a href="https://ahmadovmaintenance.com/" class="link" target="_blank" rel="noopener">View project</a>
+        </article>
+
+        <article class="project card" role="listitem">
+          <h3>Solar System (Learning App)</h3>
+          <p>Interactive educational app demonstrating animations and responsive design.</p>
+          <div class="tech">
+            <span class="pill small">HTML</span>
+            <span class="pill small">CSS</span>
+            <span class="pill small">JS</span>
+          </div>
+          <a href="https://github.com/Umairkhan603/solarsystem" class="link" target="_blank" rel="noopener">View project</a>
+        </article>
+
+        <article class="project card" role="listitem">
+          <h3>Temperature Converter </h3>
+          <p>Utility tools including temperature conversion </p>
+          <div class="tech">
+            <span class="pill small">JS</span>
+            <span class="pill small">Responsive UI</span>
+          </div>
+          <a href="https://github.com/Umairkhan603/temperture-conveter" class="link" target="_blank" rel="noopener">View project</a>
+        </article>
+        <article class="project card" role="listitem">
+  <h3>Weather Forecast App</h3>
+  <p>
+    A real-time weather forecasting web app that provides detailed
+    temperature, humidity, and condition updates using public weather APIs.
+  </p>
+  <div class="tech">
+    <span class="pill small">JavaScript</span>
+    <span class="pill small">OpenWeather API</span>
+    <span class="pill small">Responsive Design</span>
+  </div>
+  <a
+    href="https://github.com/Umairkhan603/weatherforecast"
+    class="link"
+    target="_blank"
+    rel="noopener"
+  >
+    View Project
+  </a>
+</article>
+<article class="project card" role="listitem">
+  <h3>E-Commerce Website</h3>
+  <p>
+    A modern e-commerce website with dynamic product listings, shopping cart
+    functionality, and a fully responsive user interface built for seamless
+    shopping experiences.
+  </p>
+  <div class="tech">
+    <span class="pill small">HTML</span>
+    <span class="pill small">CSS</span>
+    <span class="pill small">JavaScript</span>
+  </div>
+  <a
+    href="https://github.com/Umairkhan603/ecommerce"
+    class="link"
+    target="_blank"
+    rel="noopener"
+  >
+    View Project
+  </a>
+</article>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section alt" aria-labelledby="certs-title">
+    <div class="container">
+      <h2 id="certs-title" class="section-title"><span class="accent">Certifications</span></h2>
+      <p class="lead">Industry-recognized credentials validating expertise</p>
+
+      <div class="grid certs-grid">
+        <div class="cert card">
+          <div class="cert-head">
+            <span class="pill small">2024</span>
+            <span class="pill small accent">Professional</span>
+          </div>
+          <h4>AWS Certified Solutions Architect</h4>
+          <p class="muted">Amazon Web Services</p>
+        </div>
+
+        <div class="cert card">
+          <div class="cert-head">
+            <span class="pill small">2023</span>
+            <span class="pill small accent">Professional</span>
+          </div>
+          <h4>Certified Kubernetes Administrator (CKA)</h4>
+          <p class="muted">CNCF</p>
+        </div>
+
+        <div class="cert card">
+          <div class="cert-head">
+            <span class="pill small">2023</span>
+            <span class="pill small accent">Associate</span>
+          </div>
+          <h4>HashiCorp Certified: Terraform Associate</h4>
+          <p class="muted">HashiCorp</p>
+        </div>
+
+        <div class="cert card">
+          <div class="cert-head">
+            <span class="pill small">2023</span>
+            <span class="pill small accent">Expert</span>
+          </div>
+          <h4>Microsoft Azure DevOps Engineer Expert</h4>
+          <p class="muted">Microsoft</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section" aria-labelledby="contact-title">
+    <div class="container narrow">
+      <h2 id="contact-title" class="section-title">Get In <span class="accent">Touch</span></h2>
+      <p class="lead">Have a project in mind or want to discuss DevOps best practices? Let's connect!</p>
+
+      <div class="card contact-card">
+        <!-- Replace the action URL with your Formspree or other endpoint to enable real submissions -->
+        <form id="contactForm" class="form" action="https://formspree.io/f/your-form-id" method="POST">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" placeholder="Project Inquiry" />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn primary full">
+            <svg class="icon mail" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l9 7 9-7v12H3z" fill="currentColor"/></svg>
+            Send Message
+          </button>
+        </form>
+        <p id="formNotice" class="muted" aria-live="polite" style="margin-top:12px;font-size:13px;">
+          Tip: Replace the form action URL with your Formspree (or other) endpoint for real delivery.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container footer-inner">
+    <div class="brand">
+      <svg class="icon terminal" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h6M4 18h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-text">UmairKhan.dev</span>
+    </div>
+
+    <div class="socials">
+      <a href="https://github.com/Umairkhan603" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.6-4-1.6-.6-1.6-1.4-2-1.4-2-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1 .1 1.6.7 2 .9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.9 0-1.3.4-2.3 1-3.2-.1-.3-.4-1.6.1-3.3 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.7.2 3 .1 3.3.6.8 1 1.9 1 3.2 0 4.6-2.7 5.6-5.3 5.9.4.4.8 1 .8 2v3c0 .3.2.6.8.5A12 12 0 0 0 12 .5z" fill="currentColor"/></svg></a>
+      <a href="www.linkedin.com/in/muhammad-umair-khan-3b79b7280" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.6v1.7h.05c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5V21H17v-5.3c0-1.3 0-3-1.8-3s-2 1.3-2 2.9V21H10z" fill="currentColor"/></svg></a>
+      <a href="mailto:umair@example.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v12h18V6l-9 6L3 6z" fill="currentColor"/></svg></a>
+    </div>
+
+    <div class="copyright">© 2025 Muhammad Umair Khan. All rights reserved.</div>
+  </div>
+</footer>
+```
+
+  </div>
+
+  <script src="script.js" type="module"></script>
+
+</body>
+</html>
